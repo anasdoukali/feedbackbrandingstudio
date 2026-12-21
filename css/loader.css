@@ -156,3 +156,11 @@
     height: 300px;
   }
 }
+/* Real project marks in the opening brand sequence. */
+.mxd-loader__images.feedback-brand-intro { width: min(360px, 80vw); height: 260px; }
+.feedback-brand-slide { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; background:var(--logo-bg); opacity:0; overflow:hidden; border-radius:4px; }
+.feedback-brand-slide:first-child { opacity:1; }
+.feedback-brand-window { position:relative; width:min(72%, calc(150px * var(--logo-aspect))); aspect-ratio:var(--logo-ratio); overflow:hidden; transform:rotate(var(--logo-rotation)); }
+.feedback-brand-intro .feedback-brand-window img { opacity:1; width:var(--logo-width); max-width:none; height:auto; left:var(--logo-left); top:var(--logo-top); object-fit:initial; transform:none; }
+.feedback-brand-name { position:absolute; left:12px; right:12px; bottom:12px; color:#fff; background:#111; border-radius:3px; padding:7px 10px; font:500 11px/1.3 Arial,sans-serif; text-align:center; letter-spacing:.05em; }
+@media (prefers-reduced-motion:reduce) { .feedback-brand-slide { opacity:0 !important; } .feedback-brand-slide:first-child { opacity:1 !important; } }
