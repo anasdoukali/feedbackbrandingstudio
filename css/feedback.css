@@ -200,3 +200,16 @@
   padding-right: .12em;
   margin-top: .28em;
 }
+
+/* Studio expertise, adapted from the former Urban Fusion website. */
+.feedback-expertise { padding-top:8rem; padding-bottom:10rem; }
+.feedback-expertise-kicker { font-size:1.3rem; text-transform:uppercase; letter-spacing:.12em; margin-bottom:2.4rem; color:var(--accent); }
+.feedback-expertise h2 { font-size:clamp(4rem,6vw,9rem); line-height:1.05; letter-spacing:-.04em; margin-bottom:3rem; }
+.feedback-expertise-intro { max-width:65ch; font-size:clamp(1.8rem,2vw,2.6rem); line-height:1.6; margin-bottom:6rem; }
+.feedback-expertise-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:4rem; }
+.feedback-expertise-grid article { border-top:1px solid var(--t-medium); padding-top:2rem; }
+.feedback-expertise-number { font-size:1.3rem; color:var(--accent); }
+.feedback-expertise-grid h3 { font-size:clamp(2.4rem,2.5vw,3.6rem); margin:2rem 0; line-height:1.15; }
+.feedback-expertise-grid p { font-size:1.7rem; line-height:1.7; }
+@media(max-width:991px) { .feedback-expertise-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:3rem; } }
+@media(max-width:575px) { .feedback-expertise { padding-top:5rem; padding-bottom:6rem; } .feedback-expertise-grid { grid-template-columns:1fr; } }

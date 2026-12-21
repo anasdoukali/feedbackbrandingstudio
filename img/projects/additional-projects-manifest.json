@@ -1,0 +1,404 @@
+[
+  {
+    "folder": "A&A",
+    "slug": "aa-ambulance",
+    "name": "A&A Ambulance Service",
+    "category": "Branding",
+    "color": "#093e68",
+    "accent": "#b8e5ff",
+    "font": "Arial, sans-serif",
+    "headline": "Une identité au service de l’urgence.",
+    "description": "Création de l’identité de marque et du logotype d’A&A Ambulance Service.",
+    "text": "Le projet associe un symbole médical et une signature graphique reconnaissable. Les applications présentées déclinent cette identité sur les véhicules, les tenues et la façade.",
+    "source": "https://urbanfusion.agency/project/7",
+    "original": "Branding",
+    "cover": "A&A-Bati.png",
+    "assets": [
+      {
+        "source_path": "img/projects 1/A&A/A&A-Bati.png",
+        "path": "img/projects/aa-ambulance/00-full.webp",
+        "preview": "img/projects/aa-ambulance/00-960.webp",
+        "small": "img/projects/aa-ambulance/00-480.webp",
+        "width": 1672,
+        "height": 941,
+        "caption": "A&A-Bati",
+        "display_caption": "Identité & signalétique"
+      },
+      {
+        "source_path": "img/projects 1/A&A/A&A ambulance-01.png",
+        "path": "img/projects/aa-ambulance/01-full.webp",
+        "preview": "img/projects/aa-ambulance/01-960.webp",
+        "small": "img/projects/aa-ambulance/01-480.webp",
+        "width": 1672,
+        "height": 941,
+        "caption": "A&A ambulance-01",
+        "display_caption": "Identité en situation"
+      },
+      {
+        "source_path": "img/projects 1/A&A/A&A ambulance-02.png",
+        "path": "img/projects/aa-ambulance/02-full.webp",
+        "preview": "img/projects/aa-ambulance/02-960.webp",
+        "small": "img/projects/aa-ambulance/02-480.webp",
+        "width": 1672,
+        "height": 941,
+        "caption": "A&A ambulance-02",
+        "display_caption": "Tenues professionnelles"
+      },
+      {
+        "source_path": "img/projects 1/A&A/A&A ambulance-03.png",
+        "path": "img/projects/aa-ambulance/03-full.webp",
+        "preview": "img/projects/aa-ambulance/03-960.webp",
+        "small": "img/projects/aa-ambulance/03-480.webp",
+        "width": 1672,
+        "height": 941,
+        "caption": "A&A ambulance-03",
+        "display_caption": "Identité sur le terrain"
+      },
+      {
+        "source_path": "img/projects 1/A&A/A&A ambulance.png",
+        "path": "img/projects/aa-ambulance/04-full.webp",
+        "preview": "img/projects/aa-ambulance/04-960.webp",
+        "small": "img/projects/aa-ambulance/04-480.webp",
+        "width": 1672,
+        "height": 941,
+        "caption": "A&A ambulance",
+        "display_caption": "Marquage des véhicules"
+      }
+    ]
+  },
+  {
+    "folder": "B2L",
+    "slug": "b2l",
+    "name": "B2L / Témara Textiles",
+    "category": "Identité visuelle & charte graphique",
+    "color": "#6a4805",
+    "accent": "#ffe1a0",
+    "font": "Arial Black, Arial, sans-serif",
+    "headline": "Une signature qui se tisse.",
+    "description": "Identité visuelle et guide de marque pour B2L / Témara Textiles.",
+    "text": "Un monogramme noir et jaune structure les applications présentées : manuel de marque, étiquettes textiles, colis, véhicules et espaces d’accueil.",
+    "source": null,
+    "original": null,
+    "cover": "Guide de marque B2L en lumière dorée.png",
+    "assets": [
+      {
+        "source_path": "img/projects 1/B2L/Guide de marque B2L en lumière dorée.png",
+        "path": "img/projects/b2l/00-full.webp",
+        "preview": "img/projects/b2l/00-960.webp",
+        "small": "img/projects/b2l/00-480.webp",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Guide de marque B2L en lumière dorée",
+        "display_caption": "Guide de marque"
+      },
+      {
+        "source_path": "img/projects 1/B2L/Brochure B2L ouverte en studio.png",
+        "path": "img/projects/b2l/01-full.webp",
+        "preview": "img/projects/b2l/01-960.webp",
+        "small": "img/projects/b2l/01-480.webp",
+        "width": 1199,
+        "height": 1312,
+        "caption": "Brochure B2L ouverte en studio",
+        "display_caption": "Brochure de présentation"
+      },
+      {
+        "source_path": "img/projects 1/B2L/Camion devant entrepôt, logos retirés.png",
+        "path": "img/projects/b2l/02-full.webp",
+        "preview": "img/projects/b2l/02-960.webp",
+        "small": "img/projects/b2l/02-480.webp",
+        "width": 1446,
+        "height": 1087,
+        "caption": "Camion devant entrepôt, logos retirés",
+        "display_caption": "Flotte & transport"
+      },
+      {
+        "source_path": "img/projects 1/B2L/Colis B2L Témara sur convoyeur.png",
+        "path": "img/projects/b2l/03-full.webp",
+        "preview": "img/projects/b2l/03-960.webp",
+        "small": "img/projects/b2l/03-480.webp",
+        "width": 1448,
+        "height": 1086,
+        "caption": "Colis B2L Témara sur convoyeur",
+        "display_caption": "Emballages & logistique"
+      },
+      {
+        "source_path": "img/projects 1/B2L/Étiquette textile B2L sur tissu sombre.png",
+        "path": "img/projects/b2l/04-full.webp",
+        "preview": "img/projects/b2l/04-960.webp",
+        "small": "img/projects/b2l/04-480.webp",
+        "width": 1448,
+        "height": 1086,
+        "caption": "Étiquette textile B2L sur tissu sombre",
+        "display_caption": "Étiquette textile"
+      },
+      {
+        "source_path": "img/projects 1/B2L/Manuel de design B2L en lumière dorée.png",
+        "path": "img/projects/b2l/05-full.webp",
+        "preview": "img/projects/b2l/05-960.webp",
+        "small": "img/projects/b2l/05-480.webp",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Manuel de design B2L en lumière dorée",
+        "display_caption": "Charte graphique"
+      },
+      {
+        "source_path": "img/projects 1/B2L/Manuel de marque B2L Témara.png",
+        "path": "img/projects/b2l/06-full.webp",
+        "preview": "img/projects/b2l/06-960.webp",
+        "small": "img/projects/b2l/06-480.webp",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Manuel de marque B2L Témara",
+        "display_caption": "Manuel de marque"
+      },
+      {
+        "source_path": "img/projects 1/B2L/Maquette de couverture élégante sur tissu sombre.png",
+        "path": "img/projects/b2l/07-full.webp",
+        "preview": "img/projects/b2l/07-960.webp",
+        "small": "img/projects/b2l/07-480.webp",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Maquette de couverture élégante sur tissu sombre",
+        "display_caption": "Couverture du guide"
+      },
+      {
+        "source_path": "img/projects 1/B2L/Réception industrielle B2L Textiles.png",
+        "path": "img/projects/b2l/08-full.webp",
+        "preview": "img/projects/b2l/08-960.webp",
+        "small": "img/projects/b2l/08-480.webp",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Réception industrielle B2L Textiles",
+        "display_caption": "Identité des espaces"
+      },
+      {
+        "source_path": "img/projects 1/B2L/Sommaire jaune, identité graphique moderne.png",
+        "path": "img/projects/b2l/09-full.webp",
+        "preview": "img/projects/b2l/09-960.webp",
+        "small": "img/projects/b2l/09-480.webp",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Sommaire jaune, identité graphique moderne",
+        "display_caption": "Structure du guide"
+      }
+    ]
+  },
+  {
+    "folder": "Bakkal",
+    "slug": "bakkal",
+    "name": "Bakkal",
+    "category": "Édition & communication",
+    "color": "#25462c",
+    "accent": "#c9efab",
+    "font": "Georgia, serif",
+    "headline": "La nature, à portée de marque.",
+    "description": "Supports de communication pour Bakkal, expériences de nature.",
+    "text": "Une série de cartes associe photographies, textes et repères colorés. Les visuels présentent les différentes expériences de Bakkal, entre nature et artisanat.",
+    "source": null,
+    "original": null,
+    "cover": "Cartes Bakkal sur table anthracite.png",
+    "assets": [
+      {
+        "source_path": "img/projects 1/Bakkal/Cartes Bakkal sur table anthracite.png",
+        "path": "img/projects/bakkal/00-full.webp",
+        "preview": "img/projects/bakkal/00-960.webp",
+        "small": "img/projects/bakkal/00-480.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "Cartes Bakkal sur table anthracite",
+        "display_caption": "Cartes de présentation"
+      },
+      {
+        "source_path": "img/projects 1/Bakkal/Cartes Bakkal sur étagère ombragée.png",
+        "path": "img/projects/bakkal/01-full.webp",
+        "preview": "img/projects/bakkal/01-960.webp",
+        "small": "img/projects/bakkal/01-480.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "Cartes Bakkal sur étagère ombragée",
+        "display_caption": "Nature & découverte"
+      },
+      {
+        "source_path": "img/projects 1/Bakkal/Cartes Bakkal, artisanat et nature.png",
+        "path": "img/projects/bakkal/02-full.webp",
+        "preview": "img/projects/bakkal/02-960.webp",
+        "small": "img/projects/bakkal/02-480.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "Cartes Bakkal, artisanat et nature",
+        "display_caption": "Artisanat & nature"
+      },
+      {
+        "source_path": "img/projects 1/Bakkal/Cartes Bakkal, ferme naturelle et design contemporain.png",
+        "path": "img/projects/bakkal/03-full.webp",
+        "preview": "img/projects/bakkal/03-960.webp",
+        "small": "img/projects/bakkal/03-480.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "Cartes Bakkal, ferme naturelle et design contemporain",
+        "display_caption": "Expérience à la ferme"
+      },
+      {
+        "source_path": "img/projects 1/Bakkal/Cartes postales Bakkal, nature authentique.png",
+        "path": "img/projects/bakkal/04-full.webp",
+        "preview": "img/projects/bakkal/04-960.webp",
+        "small": "img/projects/bakkal/04-480.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "Cartes postales Bakkal, nature authentique",
+        "display_caption": "Cartes postales"
+      }
+    ]
+  },
+  {
+    "folder": "Booker",
+    "slug": "booker",
+    "name": "Booker Studio",
+    "category": "Création de logotype",
+    "color": "#41245a",
+    "accent": "#edc7ff",
+    "font": "Arial, sans-serif",
+    "headline": "Donner une scène à l’identité.",
+    "description": "Création du logotype de Booker Studio.",
+    "text": "Le symbole et le nom composent une signature de marque déclinée dans les espaces. Les deux vues présentent son application à l’accueil et sur la façade.",
+    "source": "https://urbanfusion.agency/project/15",
+    "original": "Logo design",
+    "cover": "Booker_enregistrement.png",
+    "assets": [
+      {
+        "source_path": "img/projects 1/Booker/Booker_enregistrement.png",
+        "path": "img/projects/booker/00-full.webp",
+        "preview": "img/projects/booker/00-960.webp",
+        "small": "img/projects/booker/00-480.webp",
+        "width": 1672,
+        "height": 941,
+        "caption": "Booker_enregistrement",
+        "display_caption": "Identité de l’accueil"
+      },
+      {
+        "source_path": "img/projects 1/Booker/Booker_enregistrement-01.png",
+        "path": "img/projects/booker/01-full.webp",
+        "preview": "img/projects/booker/01-960.webp",
+        "small": "img/projects/booker/01-480.webp",
+        "width": 1672,
+        "height": 941,
+        "caption": "Booker_enregistrement-01",
+        "display_caption": "Signature en façade"
+      }
+    ]
+  },
+  {
+    "folder": "Dunes et desert",
+    "slug": "dunes-et-desert",
+    "name": "Dunes & Désert",
+    "category": "Édition",
+    "color": "#78451f",
+    "accent": "#ffdfab",
+    "font": "Arial Black, Arial, sans-serif",
+    "headline": "L’aventure commence sur le papier.",
+    "description": "Création d’une brochure de présentation des activités de plein air de Dunes & Désert.",
+    "text": "La brochure rassemble les expériences proposées autour de Marrakech : quad, buggy, randonnée dans le Haut Atlas et paddle sur le lac Takerkoust. Photographies et mise en page rythment la découverte des activités.",
+    "source": "https://urbanfusion.agency/project/26",
+    "original": "Creation of brochure presenting outdoor activities",
+    "cover": "Brochure Marrakech aux Agrafes Argentées.png",
+    "assets": [
+      {
+        "source_path": "img/projects 1/Dunes et desert/Brochure Marrakech aux Agrafes Argentées.png",
+        "path": "img/projects/dunes-et-desert/00-full.webp",
+        "preview": "img/projects/dunes-et-desert/00-960.webp",
+        "small": "img/projects/dunes-et-desert/00-480.webp",
+        "width": 1199,
+        "height": 1312,
+        "caption": "Brochure Marrakech aux Agrafes Argentées",
+        "display_caption": "Brochure de présentation"
+      },
+      {
+        "source_path": "img/projects 1/Dunes et desert/Aventure Quad et Buggy à Marrakech.png",
+        "path": "img/projects/dunes-et-desert/01-full.webp",
+        "preview": "img/projects/dunes-et-desert/01-960.webp",
+        "small": "img/projects/dunes-et-desert/01-480.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "Aventure Quad et Buggy à Marrakech",
+        "display_caption": "Quad & buggy"
+      },
+      {
+        "source_path": "img/projects 1/Dunes et desert/Brochure Paddle sur le lac Takerkoust.png",
+        "path": "img/projects/dunes-et-desert/02-full.webp",
+        "preview": "img/projects/dunes-et-desert/02-960.webp",
+        "small": "img/projects/dunes-et-desert/02-480.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "Brochure Paddle sur le lac Takerkoust",
+        "display_caption": "Paddle au lac Takerkoust"
+      },
+      {
+        "source_path": "img/projects 1/Dunes et desert/Brochure Soft Trek dans le Haut Atlas.png",
+        "path": "img/projects/dunes-et-desert/03-full.webp",
+        "preview": "img/projects/dunes-et-desert/03-960.webp",
+        "small": "img/projects/dunes-et-desert/03-480.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "Brochure Soft Trek dans le Haut Atlas",
+        "display_caption": "Randonnée dans le Haut Atlas"
+      },
+      {
+        "source_path": "img/projects 1/Dunes et desert/Brochure aventure désert et montagne.png",
+        "path": "img/projects/dunes-et-desert/04-full.webp",
+        "preview": "img/projects/dunes-et-desert/04-960.webp",
+        "small": "img/projects/dunes-et-desert/04-480.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "Brochure aventure désert et montagne",
+        "display_caption": "Désert & montagne"
+      },
+      {
+        "source_path": "img/projects 1/Dunes et desert/Catalogue Dunes & Désert _ aventure graphique.png",
+        "path": "img/projects/dunes-et-desert/05-full.webp",
+        "preview": "img/projects/dunes-et-desert/05-960.webp",
+        "small": "img/projects/dunes-et-desert/05-480.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "Catalogue Dunes & Désert _ aventure graphique",
+        "display_caption": "Catalogue des activités"
+      }
+    ]
+  },
+  {
+    "folder": "MACMA",
+    "slug": "macma",
+    "name": "MACMA",
+    "category": "Identité visuelle & édition",
+    "color": "#48423b",
+    "accent": "#ffe0a1",
+    "font": "Georgia, serif",
+    "headline": "Une identité pour l’art et la culture.",
+    "description": "Création de la charte graphique et du concept d’identité du MACMA.",
+    "text": "Le Musée d’Art et de Culture de Marrakech prend la parole à travers un logotype typographique et une brochure. Les compositions présentées associent le monogramme du musée aux œuvres exposées.",
+    "source": "https://urbanfusion.agency/project/3",
+    "original": "Creation of graphic charter and concept of identity",
+    "cover": "Logo du Musée d’Art et de Culture de Marrakech.png",
+    "assets": [
+      {
+        "source_path": "img/projects 1/MACMA/Logo du Musée d’Art et de Culture de Marrakech.png",
+        "path": "img/projects/macma/00-full.webp",
+        "preview": "img/projects/macma/00-960.webp",
+        "small": "img/projects/macma/00-480.webp",
+        "width": 1536,
+        "height": 1024,
+        "caption": "Logo du Musée d’Art et de Culture de Marrakech",
+        "display_caption": "Logotype du musée"
+      },
+      {
+        "source_path": "img/projects 1/MACMA/Maquette de brochure du musée MACMA.png",
+        "path": "img/projects/macma/01-full.webp",
+        "preview": "img/projects/macma/01-960.webp",
+        "small": "img/projects/macma/01-480.webp",
+        "width": 1086,
+        "height": 1448,
+        "caption": "Maquette de brochure du musée MACMA",
+        "display_caption": "Brochure du musée"
+      }
+    ]
+  }
+]
