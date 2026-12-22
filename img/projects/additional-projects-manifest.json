@@ -260,7 +260,7 @@
     "font": "Arial, sans-serif",
     "headline": "Donner une scène à l’identité.",
     "description": "Création du logotype de Booker Studio.",
-    "text": "Le symbole et le nom composent une signature de marque déclinée dans les espaces. Les deux vues présentent son application à l’accueil et sur la façade.",
+    "text": "Le symbole et le nom composent une signature de marque déclinée dans les espaces et sur les supports de communication. Façade, accueil, sac de marque et campagne Listen présentent les différentes applications de cette identité.",
     "source": "https://urbanfusion.agency/project/15",
     "original": "Logo design",
     "cover": "Booker_enregistrement.png",
@@ -284,6 +284,66 @@
         "height": 941,
         "caption": "Booker_enregistrement-01",
         "display_caption": "Signature en façade"
+      },
+      {
+        "source_path": "img/projects 1/Booker/8d6e6dc24a91ec14fe22507e5afdc879.jpg",
+        "path": "img/projects/booker/02-full.webp",
+        "preview": "img/projects/booker/02-960.webp",
+        "small": "img/projects/booker/02-480.webp",
+        "width": 2500,
+        "height": 3000,
+        "caption": "Sac de marque",
+        "display_caption": "Sac de marque"
+      },
+      {
+        "source_path": "img/projects 1/Booker/b6af07ceed4b170ddbef3010be25bf57.jpg",
+        "path": "img/projects/booker/03-full.webp",
+        "preview": "img/projects/booker/03-960.webp",
+        "small": "img/projects/booker/03-480.webp",
+        "width": 5000,
+        "height": 3177,
+        "caption": "Signalétique extérieure",
+        "display_caption": "Signalétique extérieure"
+      },
+      {
+        "source_path": "img/projects 1/Booker/ccb65db6a72baa0cab1fb874c78180e3.jpg",
+        "path": "img/projects/booker/04-full.webp",
+        "preview": "img/projects/booker/04-960.webp",
+        "small": "img/projects/booker/04-480.webp",
+        "width": 2500,
+        "height": 1667,
+        "caption": "Campagne Listen — déclinaisons",
+        "display_caption": "Campagne Listen — déclinaisons"
+      },
+      {
+        "source_path": "img/projects 1/Booker/c27c435f077607094f7af34b2e19477d.jpg",
+        "path": "img/projects/booker/05-full.webp",
+        "preview": "img/projects/booker/05-960.webp",
+        "small": "img/projects/booker/05-480.webp",
+        "width": 2644,
+        "height": 3965,
+        "caption": "Affiche événementielle",
+        "display_caption": "Affiche événementielle"
+      },
+      {
+        "source_path": "img/projects 1/Booker/0f8f05e9430416a5bc0f44955fc5ef58.jpg",
+        "path": "img/projects/booker/06-full.webp",
+        "preview": "img/projects/booker/06-960.webp",
+        "small": "img/projects/booker/06-480.webp",
+        "width": 4256,
+        "height": 3181,
+        "caption": "Affichage intérieur",
+        "display_caption": "Affichage intérieur"
+      },
+      {
+        "source_path": "img/projects 1/Booker/fbf653e563be8924260b9fd8c883a63a.jpg",
+        "path": "img/projects/booker/07-full.webp",
+        "preview": "img/projects/booker/07-960.webp",
+        "small": "img/projects/booker/07-480.webp",
+        "width": 4000,
+        "height": 2800,
+        "caption": "Affichage urbain",
+        "display_caption": "Affichage urbain"
       }
     ]
   },
@@ -374,7 +434,7 @@
     "font": "Georgia, serif",
     "headline": "Une identité pour l’art et la culture.",
     "description": "Création de la charte graphique et du concept d’identité du MACMA.",
-    "text": "Le Musée d’Art et de Culture de Marrakech prend la parole à travers un logotype typographique et une brochure. Les compositions présentées associent le monogramme du musée aux œuvres exposées.",
+    "text": "Le Musée d’Art et de Culture de Marrakech prend la parole à travers un logotype typographique et une brochure. La charte précise les versions du logotype, les couleurs et la typographie, puis décline cette identité sur la papeterie et les supports imprimés.",
     "source": "https://urbanfusion.agency/project/3",
     "original": "Creation of graphic charter and concept of identity",
     "cover": "Logo du Musée d’Art et de Culture de Marrakech.png",
@@ -398,6 +458,66 @@
         "height": 1448,
         "caption": "Maquette de brochure du musée MACMA",
         "display_caption": "Brochure du musée"
+      },
+      {
+        "source_path": "img/projects/macma/1ece227e077f5c738e7e6bc2e894df4c.jpg",
+        "path": "img/projects/macma/02-full.webp",
+        "preview": "img/projects/macma/02-960.webp",
+        "small": "img/projects/macma/02-480.webp",
+        "width": 1440,
+        "height": 1815,
+        "caption": "Versions du logotype",
+        "display_caption": "Versions du logotype"
+      },
+      {
+        "source_path": "img/projects/macma/1b38182457f964670b32de09cde22196.jpg",
+        "path": "img/projects/macma/03-full.webp",
+        "preview": "img/projects/macma/03-960.webp",
+        "small": "img/projects/macma/03-480.webp",
+        "width": 1440,
+        "height": 958,
+        "caption": "Palette de couleurs",
+        "display_caption": "Palette de couleurs"
+      },
+      {
+        "source_path": "img/projects/macma/7172f44c298c6d040554ad01df15f78d.jpg",
+        "path": "img/projects/macma/04-full.webp",
+        "preview": "img/projects/macma/04-960.webp",
+        "small": "img/projects/macma/04-480.webp",
+        "width": 1440,
+        "height": 1109,
+        "caption": "Typographie de marque",
+        "display_caption": "Typographie de marque"
+      },
+      {
+        "source_path": "img/projects/macma/35d6b8c9d30aeee80ed25b2d6ae18424.jpg",
+        "path": "img/projects/macma/05-full.webp",
+        "preview": "img/projects/macma/05-960.webp",
+        "small": "img/projects/macma/05-480.webp",
+        "width": 1440,
+        "height": 1623,
+        "caption": "Papeterie & identité graphique",
+        "display_caption": "Papeterie & identité graphique"
+      },
+      {
+        "source_path": "img/projects/macma/3b9df95e712809c1f9060c7dfcedcdc2.jpg",
+        "path": "img/projects/macma/06-full.webp",
+        "preview": "img/projects/macma/06-960.webp",
+        "small": "img/projects/macma/06-480.webp",
+        "width": 1440,
+        "height": 1795,
+        "caption": "Cartes & supports imprimés",
+        "display_caption": "Cartes & supports imprimés"
+      },
+      {
+        "source_path": "img/projects/macma/3ec17d37fcb724983069e9b3fa9eccf4.jpg",
+        "path": "img/projects/macma/07-full.webp",
+        "preview": "img/projects/macma/07-960.webp",
+        "small": "img/projects/macma/07-480.webp",
+        "width": 1438,
+        "height": 1390,
+        "caption": "Univers du musée",
+        "display_caption": "Univers du musée"
       }
     ]
   }

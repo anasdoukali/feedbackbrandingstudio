@@ -56,3 +56,6 @@ html.feedback-gallery-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .feedback-work-cover img, .feedback-work-expand { transition: none; }
 }
+
+/* Consistent tracking for every project title in the Work grid. */
+.feedback-work-title { letter-spacing: .01em; overflow-wrap: normal; }
