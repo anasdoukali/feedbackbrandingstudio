@@ -219,3 +219,34 @@
 .feedback-expertise-grid p { font-size:1.7rem; line-height:1.7; }
 @media(max-width:991px) { .feedback-expertise-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:3rem; } }
 @media(max-width:575px) { .feedback-expertise { padding-top:5rem; padding-bottom:6rem; } .feedback-expertise-grid { grid-template-columns:1fr; } }
+
+/* Consistent alternating studio spreads. */
+.feedback-manifest-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.feedback-manifest-row .feedback-manifest-photo { width: 100%; }
+.feedback-manifest-row .feedback-manifest-photo img { aspect-ratio: 4 / 3; object-fit: contain; }
+.feedback-manifest-copy h2 span { color: var(--accent); }
+.feedback-manifest-copy .feedback-manifest-kicker { font-size: 1.4rem; text-transform: uppercase; letter-spacing: .12em; }
+:root[color-scheme="light"] .mxd-header .feedback-full-logo { filter: brightness(0); }
+:root[color-scheme="light"] .mxd-header .mxd-logo,
+:root[color-scheme="light"] .mxd-header .mxd-header__link,
+:root[color-scheme="light"] .mxd-header .mxd-color-switcher { color: #111; }
+@media (max-width: 767px) {
+  .feedback-manifest-row { grid-template-columns: minmax(0, 1fr); }
+}
+
+:root[color-scheme="light"] .mxd-menu__hamburger:not(.active) .hamburger__line { background-color: #111; }
+
+/* Use one text size throughout the studio's image-and-copy sections. */
+.feedback-manifest-row .feedback-manifest-copy h2,
+.feedback-manifest-row .feedback-manifest-copy p,
+.feedback-manifest-row .feedback-manifest-copy .feedback-manifest-kicker {
+  font-size: clamp(2.34rem, 1.95vw, 3.12rem);
+  line-height: 1.65;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+/* Keep the light-theme menu strokes from blending into the page background. */
+:root[color-scheme="light"] .mxd-menu__contain { mix-blend-mode: normal; }
+:root[color-scheme="light"] .mxd-menu__hamburger.active .hamburger__line { background-color: #fff; }
