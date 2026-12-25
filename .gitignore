@@ -7,3 +7,7 @@ img/generated/*prompt*.txt
 img/placeholder-*.svg
 .vercel
 .env*
+!.env.example
+node_modules/
+test-results/
+playwright-report/

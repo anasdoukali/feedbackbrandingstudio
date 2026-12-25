@@ -9,8 +9,8 @@ body:has(.contact-editorial) { --contact-paper: #f5f5f5; --contact-muted: #90909
 .inner-headline__title .contact-poster { font-family: "Manrope", Arial, sans-serif; font-size: clamp(4.5rem, 6.3vw, 12rem); font-weight: 800; line-height: .95; letter-spacing: -.06em; color: var(--contact-paper); padding: 0; margin: 0; }
 .contact-line { display: block; overflow: hidden; padding: .1em .08em .15em 0; margin-bottom: -.17em; }
 .contact-line > span { display: block; }
-.contact-outline { color: transparent; -webkit-text-stroke: 1px var(--contact-paper); transition: color .5s ease; }
-.contact-outline:hover { color: var(--contact-paper); }
+.contact-solid { color: var(--contact-muted); transition: color .25s ease; }
+.contact-solid:hover { color: var(--contact-paper); }
 .contact-orange { color: var(--contact-orange); }
 .contact-poster-bottom { border-top: 1px solid var(--contact-rule); padding-top: 2.8rem; margin-top: 4.5rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
 .contact-poster-bottom p { font-size: 1.6rem; line-height: 1.5; color: var(--contact-muted); max-width: 24ch; }
@@ -30,6 +30,8 @@ body:has(.contact-editorial) { --contact-paper: #f5f5f5; --contact-muted: #90909
 .contact-editorial textarea::placeholder { color: var(--contact-muted); opacity: 1; }
 .contact-editorial .feedback-form-note,
 .contact-editorial .feedback-contact-location { color: var(--contact-muted); font-size: 1.4rem; line-height: 1.6; }
+body:has(.contact-editorial) .feedback-footer-info .justify-start .footer-data { font-size: 1.5rem; line-height: 1.65; }
+body:has(.contact-editorial) .feedback-footer-info .justify-start .footer-blocks__data { gap: 1.4rem; }
 @keyframes contact-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
 @media (min-width: 1200px) { .contact-form-column { padding-left: clamp(3rem, 5vw, 9rem); padding-top: 5rem; } }
 @media (max-width: 1199px) { .inner-headline__title .contact-poster { font-size: clamp(4.5rem, 10.4vw, 11rem); } .contact-editorial { padding-top: 5rem; } }

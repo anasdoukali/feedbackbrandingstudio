@@ -120,6 +120,12 @@
 .feedback-footer-info .footer-blocks__column { width: 100%; padding-top: 0; padding-bottom: 0; }
 .feedback-footer-logo { display: block; width: 100%; }
 .feedback-footer-info .footer-data a { overflow-wrap: anywhere; }
+/* Contact details stay readable at every scroll position, including wrapped lines. */
+.feedback-footer-info .footer-blocks__column,
+.feedback-footer-info .footer-blocks__data { min-width: 0; max-width: 100%; }
+.feedback-footer-info .footer-data { overflow: visible; }
+.feedback-footer-info .footer-data a,
+.feedback-footer-info .footer-data span { display: inline; overflow: visible; white-space: normal; overflow-wrap: anywhere; }
 @media (max-width: 991px) {
   .mxd-footer .feedback-footer-info { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 3.2rem; }
   .feedback-footer-logo { width: min(66rem, 100%); }

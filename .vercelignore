@@ -1,0 +1,10 @@
+.env*
+.git/
+node_modules/
+database/
+test/
+test-results/
+playwright-report/
+playwright.config.cjs
+scripts/
+CRM-SETUP.md

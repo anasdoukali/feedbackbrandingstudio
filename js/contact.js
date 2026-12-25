@@ -1,16 +1,29 @@
-// Keep contact delivery consistent with this static site's email links.
-document.querySelector('.feedback-contact-form')?.addEventListener('submit', function (event) {
+// A successful response means the inquiry has been committed to the CRM.
+document.querySelector('.feedback-contact-form')?.addEventListener('submit', async function (event) {
   event.preventDefault();
+  if (this.dataset.submitting) return;
+  this.dataset.submitting = 'true';
   const data = new FormData(this);
-  const body = [
-    `Nom : ${data.get('name')}`,
-    `Email : ${data.get('email')}`,
-    `Téléphone : ${data.get('phone') || 'Non renseigné'}`,
-    '',
-    data.get('message')
-  ].join('\n');
-  window.location.href = 'mailto:Hafid@FeedbackBranding.Studio?subject=' +
-    encodeURIComponent(`Nouveau projet — ${data.get('name')}`) + '&body=' + encodeURIComponent(body);
+  const button = this.querySelector('[type="submit"]');
+  const status = document.querySelector('#contact-status');
+  button.disabled = true;
+  status.textContent = 'Envoi de votre demande…';
+  try {
+    const response = await fetch('/api/leads', {
+      method: 'POST', credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(Object.fromEntries(data))
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(result.error || 'Envoi indisponible. Écrivez-nous à Hafid@FeedbackBranding.Studio.');
+    this.reset();
+    status.textContent = 'Merci ! Votre demande a été reçue. L’équipe FEEDBACK vous recontactera.';
+  } catch (error) {
+    status.textContent = error.message === 'Failed to fetch' ? 'Connexion interrompue. Réessayez ou écrivez-nous à Hafid@FeedbackBranding.Studio.' : error.message;
+  } finally {
+    button.disabled = false;
+    delete this.dataset.submitting;
+  }
 });
 
 // Reuse the site's GSAP engine; text remains visible if animation is unavailable.

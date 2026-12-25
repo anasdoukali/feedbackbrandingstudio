@@ -2763,6 +2763,8 @@ imageContainer.forEach((element) => {
 // Animation Slide Down for Line Elements
 const animSlideDownWraps = document.querySelectorAll(".anim-uni-slide-down");
 animSlideDownWraps.forEach((animSlideDownWrap) => {
+  // Footer contact details must remain fully visible, even at the scroll limit.
+  if (animSlideDownWrap.closest(".feedback-footer-info")) return;
   const animSlideDownEL = animSlideDownWrap.firstElementChild;
   gsap.fromTo(animSlideDownEL, {
     yPercent: -100,

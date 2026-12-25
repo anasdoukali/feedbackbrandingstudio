@@ -10,7 +10,9 @@ Serve this directory with any static HTTP server, for example:
 python3 -m http.server 3000
 ```
 
-Open http://localhost:3000. No build or dependency installation is required.
+Open http://localhost:3000 to preview the public pages. The connected contact
+form and private CRM require the Node server and Supabase setup described in
+[CRM-SETUP.md](CRM-SETUP.md); a static server cannot run their API endpoints.
 
 ## Structure
 
@@ -27,7 +29,7 @@ The Work page links to sixteen individual project galleries with locally saved i
 
 One original CaffèMobile image (`6dc05ccbc11f505614d1a525a98a5e9f.jpg`) returns HTTP 404 on Urban Fusion; it is marked unavailable in the manifest and excluded from the gallery.
 
-The home page concepts ESSENCE, MAISON ATLAS and NOVA remain illustrative concepts. Contact uses a mailto link. Google Fonts supplies the template typefaces.
+The home page features Royal Mansour, Cartier Saada and Ciel d’Afrique in the same order as the Work page, using their existing project covers and direct project links. The contact form submits inquiries to the CRM API when its Supabase configuration is complete; direct email links remain available. Google Fonts supplies the template typefaces.
 
 Use of the original Azurio template assets remains subject to its license.
 
